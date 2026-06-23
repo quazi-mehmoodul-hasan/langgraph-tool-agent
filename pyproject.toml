@@ -1,0 +1,23 @@
+[project]
+name = "langgraph-tool-agent"
+version = "0.1.0"
+description = "A stateful, tool-calling LLM agent built with LangGraph + LangChain, with a fully offline test path."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph>=0.2",
+    "langchain-core>=0.3",
+    "pydantic-settings>=2.1",
+    "langchain-openai>=0.2",
+    "langchain-anthropic>=0.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.4"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
